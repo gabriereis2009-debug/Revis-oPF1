@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="John Doe">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Empresa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div id="logo"><img src="logoA.png" alt=""></div>
+        <nav>
+            <menu>
+                <li class="menu-btn">Home</li>
+                <li class="menu-btn">Sobre</li>
+                <li class="menu-btn">Nossas lojas</li>
+                <li class="menu-btn">Produtos
+                    <input type="checkbox">
+                    <ul id="sub-menu">
+                        <li class="prod-list">Produto 01</li>
+                        <li class="prod-list">Produto 02</li>
+                        <li class="prod-list">Produto 03</li>
+                        <li class="prod-list">Produto 04</li>
+                        <li class="prod-list">Produto 05</li>
+                        </ul>
+                        <!-- ul não estava fechada -->
+                </li>
+                <li class="menu-btn">Fale Conosco</li>
+            </menu>
+        </nav>
+    </header>
+<main>
+    <!--tag main estava fechando ao inves de abrir  -->
+        <aside id="mkt-banner">
+           <!-- tinha um espaço antes do aside -->
+            <video src="vemai.mp4" width="80%" autoplay muted loop></video></aside>
+            <!-- o video estava em mp3 -->
+        <section id="main-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda soluta nisi
+            voluptates placeat harum quaerat, hic modi fugit magni, at cum obcaecati quibusdam neque voluptas.
+            Perspiciatis sapiente laboriosam dolorem voluptas?
+        </section>
+        <div id="product">
+                <div class="product-card">
+                    <img src="unnamed.png" alt="Produto 1">
+                    <h3>Produto 1</h3>
+                    <p>Descrição breve do produto 1.</p>
+                    <span class="price">R$ 99,90</span>
+                    <button>Comprar</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="unnamed.png" alt="Produto 2">
+                    <h3>Produto 2</h3>
+                    <p>Descrição breve do produto 2.</p>
+                    <span class="price">R$ 149,90</span>
+                    <button>Comprar</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="unnamed.png" alt="Produto 3">
+                    <h3>Produto 3</h3>
+                    <p>Descrição breve do produto 3.</p>
+                    <span class="price">R$ 89,90</span>
+                    <button>Comprar</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="unnamed.png" alt="Produto 4">
+                    <h3>Produto 4</h3>
+                    <p>Descrição breve do produto 4.</p>
+                    <span class="price">R$ 129,90</span>
+                    <button>Comprar</button>
+                </div>
+            </div>
+            <!-- div não estava fechada -->
+        <div id="banner"><img src="banner.png" alt=""></div>
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2 class="footer-logo">MinhaEmpresa</h2>
+                <!-- faltou o fechamento do h2 -->
+                <p>Conectando você ao futuro.</p>
+            </div>
+           
+
+            <div class="footer-section">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#">Nosssas lojas</a></li>
+                    <li><a href="#">Produtos</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p>Email: contato@minhaempresa.com</p>
+                <p>Telefone: (11) 1234-5678</p>
+                <div class="social-icons">
+                    <a href="#">Facebook</a> |
+                    <a href="#">Instagram</a> |
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 MinhaEmpresa. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
